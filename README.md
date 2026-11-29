@@ -11,7 +11,8 @@ Chromecast with Google TV, Nvidia Shield, onn) and your own IPTV subscription wi
 2. Allow it to install apps: Settings → Apps → Security & restrictions → Unknown sources → Downloader → on. The exact
    path varies by TV, so search Settings for "Unknown sources".
 3. Open Downloader and enter this address:
-   `https://github.com/tomma-m/matinee-releases/releases/latest/download/matinee.apk`
+   `matinee.tommamakesthings.com`
+   (the long form also works: `https://github.com/tomma-m/matinee-releases/releases/latest/download/matinee.apk`)
 4. Choose **Install** when it finishes downloading, then **Open**.
 5. In Matinee, add your provider (server, username and password), and let the first sync run.
 
