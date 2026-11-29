@@ -1,6 +1,26 @@
 # Matinee — Releases
 
-Public release channel for **Matinee**, an Android TV VOD player.
+Public release channel for **Matinee**, an Android TV player for your own IPTV provider's films and shows.
+
+## Install on your TV (friends' beta)
+
+You need an Android TV or Google TV device on Android 9 or newer (Sony, TCL,
+Chromecast with Google TV, Nvidia Shield, onn) and your own IPTV subscription with Xtream Codes or an M3U link. Matinee doesn't come with any content.
+
+1. On the TV, install **Downloader** (by AFTVnews) from the Play Store.
+2. Allow it to install apps: Settings → Apps → Security & restrictions → Unknown sources → Downloader → on. The exact
+   path varies by TV, so search Settings for "Unknown sources".
+3. Open Downloader and enter this address:
+   `https://github.com/tomma-m/matinee-releases/releases/latest/download/matinee.apk`
+4. Choose **Install** when it finishes downloading, then **Open**.
+5. In Matinee, add your provider (server, username and password), and let the first sync run.
+
+**Updates:** Matinee checks this page and offers new versions itself. Choose **Update** when it asks.
+
+**Privacy:** if Matinee crashes, it sends a crash report to the developer with your provider's details removed.
+Your provider password stays on your TV.
+
+## For the developer
 
 - `version.json` is the update manifest. The app reads it from
   `https://raw.githubusercontent.com/tomma-m/matinee-releases/main/version.json`.
