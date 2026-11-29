@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "0.0.0",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.0.0/matinee-0.0.0.apk",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "releaseNotes": "No release yet.",
+  "versionCode": 900,
+  "versionName": "0.9.0",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.9.0/matinee-0.9.0.apk",
+  "sha256": "addec91d7fe302f27746fcd1b52f997dcff2226cd2d68ee1ce4f462376e0db5c",
+  "releaseNotes": "First friends' beta. Thanks for testing!\n\n- Bring your own IPTV provider (Xtream Codes or M3U). Matinee doesn't come with any content.\n- Films and shows with artwork, plots, collections and Continue Watching, with a profile for each person.\n- Matinee offers updates by itself.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
