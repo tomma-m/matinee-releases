@@ -1,8 +1,8 @@
 {
-  "versionCode": 1000,
-  "versionName": "0.10.0",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.10.0/matinee-0.10.0.apk",
-  "sha256": "b233233c53c1a03965c01a9c641e5087e4672fe422e775bc165643b8bef18f29",
-  "releaseNotes": "**What's new**\n- See who's in it: film and show pages list the cast. Pick anyone to see everything they're in on your provider.\n- Search finds people too, and there's a new People filter.\n- Your Watchlist row on Home now has shows as well as films.\n- Moving along a show's seasons changes the episode list as you go.\n- When a film or a show's last episode ends, you're taken back to its page.\n- New episodes of shows you follow turn up sooner.\n\n**Fixes**\n- Marking something watched updates Home straight away.\n- Switching profile clears the search.\n- Cards no longer show a quality pill.\n- The selected episode is easier to see.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1100,
+  "versionName": "0.11.0",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.11.0/matinee-0.11.0.apk",
+  "sha256": "5c46ade00c7c311b5b8ac1c88a897c994e45a86283d8a3abfca360444e71d678",
+  "releaseNotes": "**What's new**\n- Search remembers your last few searches for each profile. They're listed when you open Search, with a Clear button.\n- Show pages have a Watchlist button beside Play, like films.\n- A provider's get.php playlist link now adds as a full Xtream login, so the first sync is much quicker.\n\n**Fixes**\n- A big first sync no longer gets stopped by Android and restarted over and over.\n- Adding a playlist link no longer says \"Something went wrong\" on older TVs.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
