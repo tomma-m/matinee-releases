@@ -1,8 +1,8 @@
 {
-  "versionCode": 1100,
-  "versionName": "0.11.0",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.11.0/matinee-0.11.0.apk",
-  "sha256": "5c46ade00c7c311b5b8ac1c88a897c994e45a86283d8a3abfca360444e71d678",
-  "releaseNotes": "**What's new**\n- Search remembers your last few searches for each profile. They're listed when you open Search, with a Clear button.\n- Show pages have a Watchlist button beside Play, like films.\n- A provider's get.php playlist link now adds as a full Xtream login, so the first sync is much quicker.\n\n**Fixes**\n- A big first sync no longer gets stopped by Android and restarted over and over.\n- Adding a playlist link no longer says \"Something went wrong\" on older TVs.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1110,
+  "versionName": "0.11.1",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.11.1/matinee-0.11.1.apk",
+  "sha256": "7ead403105eba8e2d6d3b88dfbbff27536348dec8f2314a4c2469936218b67b2",
+  "releaseNotes": "**What's new**\n- Settings now shows which version of Matinee you have, with a Check for updates button.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
