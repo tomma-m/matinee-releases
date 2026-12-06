@@ -1,8 +1,8 @@
 {
-  "versionCode": 1110,
-  "versionName": "0.11.1",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.11.1/matinee-0.11.1.apk",
-  "sha256": "7ead403105eba8e2d6d3b88dfbbff27536348dec8f2314a4c2469936218b67b2",
-  "releaseNotes": "**What's new**\n- Settings now shows which version of Matinee you have, with a Check for updates button.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1200,
+  "versionName": "0.12.0",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.12.0/matinee-0.12.0.apk",
+  "sha256": "2043c61f3dd2a3d6e11376eacfe72b1623f186c0fbe0866013cc40cdf5294728",
+  "releaseNotes": "**What's new**\n- Each profile can use its own provider. Pick it in Settings, change it, or remove it.\n- Every provider has a name, and you can rename it. Unnamed ones got a Transformer name.\n- Settings has one Provider row. Edit any provider's login from its menu.\n- Add provider shows Xtream and M3U side by side. Pick one and the form changes.\n- Because you watched now shows films TMDB recommends for the last film you finished.\n- A Christmas movies row on Home and a Christmas category in Movies, until 1 January.\n\n**Faster**\n- Switching profiles no longer waits for a sync to finish.\n- Home loads faster, and a profile switch doesn't queue up old loads.\n- Big M3U playlists sync faster.\n\n**Fixed**\n- A provider that no profile uses stops retrying a failed sync.\n- Remove provider no longer disappears after changing a profile's provider.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
