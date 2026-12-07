@@ -1,8 +1,8 @@
 {
-  "versionCode": 1220,
-  "versionName": "0.12.2",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.12.2/matinee-0.12.2.apk",
-  "sha256": "61a60860d2d25d0ed25cf2c64088b8b39cc0e1d0bf1fc3af6f5ff897beafacae",
-  "releaseNotes": "**What's new**\n- Settings has a Sync now button. It's greyed out while a sync is running.\n- On a person's page you can select the biography, and OK opens it in full. Their movies and shows are listed separately, newest first.\n\n**Better**\n- People search lists whole-name matches first, so \"ford\" finds Harrison Ford.\n\n**Fixed**\n- In Settings, moving up or down onto an option row lands on the option that's already selected.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1230,
+  "versionName": "0.12.3",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.12.3/matinee-0.12.3.apk",
+  "sha256": "424cf9c2c1bbc18be65da8d0975c46e0f38422233d6a5096f47667b8684bb5d4",
+  "releaseNotes": "**What's new**\n- Export tells you what it saved: how many profiles, how many watched, and how many in My List.\n- After you add a provider to a profile, Home shows the sync counts climbing.\n\n**Better**\n- Typing with the on-screen keyboard: the screen stays put and only the boxes move up, so nothing hides under the keyboard.\n- The mic button only shows on the keyboard in Search.\n- Boxes that already have text put the cursor at the end.\n- Providers with the same name show their type and address underneath, so you can tell them apart.\n\n**Fixed**\n- Edit login shows \"Loading…\" instead of empty boxes while your login loads.\n- Because You Watched updates straight away when you mark that film unwatched.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
