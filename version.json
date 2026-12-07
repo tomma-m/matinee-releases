@@ -1,8 +1,8 @@
 {
-  "versionCode": 1210,
-  "versionName": "0.12.1",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.12.1/matinee-0.12.1.apk",
-  "sha256": "460f57bfdbfad7882d7ecd4e4a4dd306ab2541c8d0e302d9f305f06396e6dd9a",
-  "releaseNotes": "**What's new**\n- Backups now include your profiles, so restoring brings everyone back.\n\n**Fixed**\n- Fixed a freeze when leaving the player.\n- On Fire TV and other remotes, the keyboard's Next button now moves through the Add provider fields.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1220,
+  "versionName": "0.12.2",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.12.2/matinee-0.12.2.apk",
+  "sha256": "61a60860d2d25d0ed25cf2c64088b8b39cc0e1d0bf1fc3af6f5ff897beafacae",
+  "releaseNotes": "**What's new**\n- Settings has a Sync now button. It's greyed out while a sync is running.\n- On a person's page you can select the biography, and OK opens it in full. Their movies and shows are listed separately, newest first.\n\n**Better**\n- People search lists whole-name matches first, so \"ford\" finds Harrison Ford.\n\n**Fixed**\n- In Settings, moving up or down onto an option row lands on the option that's already selected.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
