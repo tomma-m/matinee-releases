@@ -1,8 +1,8 @@
 {
-  "versionCode": 1230,
-  "versionName": "0.12.3",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.12.3/matinee-0.12.3.apk",
-  "sha256": "424cf9c2c1bbc18be65da8d0975c46e0f38422233d6a5096f47667b8684bb5d4",
-  "releaseNotes": "**What's new**\n- Export tells you what it saved: how many profiles, how many watched, and how many in My List.\n- After you add a provider to a profile, Home shows the sync counts climbing.\n\n**Better**\n- Typing with the on-screen keyboard: the screen stays put and only the boxes move up, so nothing hides under the keyboard.\n- The mic button only shows on the keyboard in Search.\n- Boxes that already have text put the cursor at the end.\n- Providers with the same name show their type and address underneath, so you can tell them apart.\n\n**Fixed**\n- Edit login shows \"Loading…\" instead of empty boxes while your login loads.\n- Because You Watched updates straight away when you mark that film unwatched.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1300,
+  "versionName": "0.13.0",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.13.0/matinee-0.13.0.apk",
+  "sha256": "3f810191ee82f63c80f76de3b6cdbf04d335147ddb0956e4a258c407c57f4625",
+  "releaseNotes": "**What's new: 24/7 channels**\n- Shows with a 24/7 channel on your provider get a \"24/7 channel\" button. Press it to drop straight into the loop.\n- Got more than one channel for a show? ⋯ → Other channels lets you pick, and Fix Match lets you choose the channel or turn it off.\n- Films in a collection with its own 24/7 channel show a chip on the collection row.\n- Actors with a 24/7 channel get the button on their page, under the bio.\n- Channels with a different name from the show (like \"24/7 Fresh Prince\") still find their show.\n\n**Watching a 24/7 channel**\n- It's live, so there's no pause or speed. Press Back, or OK on ←, to leave.\n- The channel list refreshes overnight, so new channels turn up the next day.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
