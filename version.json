@@ -1,8 +1,8 @@
 {
-  "versionCode": 1310,
-  "versionName": "0.13.1",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.13.1/matinee-0.13.1.apk",
-  "sha256": "9aa41e4fca2404625ae83897a513dbf88393ad06d30f438a250c98d838a7845f",
-  "releaseNotes": "**What's new**\n- Watching a 24/7 channel for a show that has more than one? Other channels, next to the screen-fit button, lets you switch without leaving the player.\n- The dots after \"Searching\" now move, so you can see it's working.\n\n**Fixed**\n- Picking a recent search keeps you in Search, instead of jumping to the side menu.\n- Holding OK to open a card's menu, then pressing Back, no longer opens the card or plays the episode when you let go.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1400,
+  "versionName": "0.14.0",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.14.0/matinee-0.14.0.apk",
+  "sha256": "6557ba3914eeb77309a4107f358afa0996ddb0defd21fd86656b41f61c20b792",
+  "releaseNotes": "**What's new**\n- Search by voice. Press the mic to the left of the search box and start talking. Your words show up as you speak, and results follow. The first time, Matinee asks to use the microphone.\n- Text boxes now have a clear (x) button inside them, so you can wipe what you typed in one press. It's in Search, provider details and profile names.\n- The buttons on movie and show pages are now icons, like the player controls. They open out to show their name when you land on them.\n- If a movie or show looks like a cinema recording or a low-quality copy, a note under the description tells you before you press Play.\n- Christmas now has two rows. \"2026 Christmas movies\" shows this year's releases, most popular first. \"Christmas movies\" shows the best-rated, with films about Christmas ahead of ones just set at it. The Movies tab splits the same way, and both lists update daily as new films come in.\n\n**Fixed**\n- Big M3U playlists no longer get stuck syncing over and over.\n- Browsing stays smooth while Matinee fills in movie and show details after you add a provider.\n- Home no longer stutters while it's loading.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
