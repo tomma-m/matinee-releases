@@ -1,8 +1,8 @@
 {
-  "versionCode": 1500,
-  "versionName": "0.15.0",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.15.0/matinee-0.15.0.apk",
-  "sha256": "6a78bea6d47929ea791249ece7e48081b14c8502a47579714d0505704bd40af5",
-  "releaseNotes": "**What's new**\n- Skip intro. On TV episodes, a \"Skip intro\" button shows up while the intro plays, and OK jumps past it. It only appears when the intro's timing is known (from TheIntroDB, a free community database), so plenty of shows have it and some don't. You can turn it off in Settings.\n- Every category now has its own page. Press Up from a row to its title, or go to See all at the end of the row, to see everything in it. Sort by name, recently added, best rated or newest release. Sorting by name gives you an A to Z bar on the right to jump through the list.\n- Search has a Categories option, so you can find a genre by name.\n- Genre rows now start with the best-rated titles, weighted by how many people rated them, so a film with three 10/10 votes doesn't jump the queue.\n- Recently Added only shows what arrived in the last 14 days. For shows, everything that came in when you first added a provider doesn't count, so the row is actually new stuff.\n- Rows with a See all show 25 titles before it.\n\n**Fixed**\n- Ratings are more reliable now that Matinee has vote counts for nearly every film and show.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1600,
+  "versionName": "0.16.0",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.16.0/matinee-0.16.0.apk",
+  "sha256": "a24047f44873a8f68eca8628de313003829fe12f5ee1954dc367bbdb1883adb4",
+  "releaseNotes": "**What's new**\n- Up Next shows up when the end credits start, not just in the last 20 seconds, so you can jump to the next episode without sitting through the credits. It uses the same TheIntroDB timings as Skip intro, so it works on the shows that have them. Everything else works like before.\n- A spinner now shows while a video is buffering, so you can tell it's loading and not stuck.\n- Big category pages open much faster. You see the first titles straight away and the rest fill in behind them.\n- Best rated sorts better. When titles have the same rating, the better-known ones come first.\n- On TVs with plenty of memory, Matinee keeps more of a film or episode loaded ahead, which should mean fewer pauses when the connection dips.\n\n**Fixed**\n- Home could briefly say \"Something went wrong\" the first time you opened Matinee after an update. It doesn't any more.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
