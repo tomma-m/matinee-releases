@@ -1,8 +1,8 @@
 {
-  "versionCode": 1600,
-  "versionName": "0.16.0",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.16.0/matinee-0.16.0.apk",
-  "sha256": "a24047f44873a8f68eca8628de313003829fe12f5ee1954dc367bbdb1883adb4",
-  "releaseNotes": "**What's new**\n- Up Next shows up when the end credits start, not just in the last 20 seconds, so you can jump to the next episode without sitting through the credits. It uses the same TheIntroDB timings as Skip intro, so it works on the shows that have them. Everything else works like before.\n- A spinner now shows while a video is buffering, so you can tell it's loading and not stuck.\n- Big category pages open much faster. You see the first titles straight away and the rest fill in behind them.\n- Best rated sorts better. When titles have the same rating, the better-known ones come first.\n- On TVs with plenty of memory, Matinee keeps more of a film or episode loaded ahead, which should mean fewer pauses when the connection dips.\n\n**Fixed**\n- Home could briefly say \"Something went wrong\" the first time you opened Matinee after an update. It doesn't any more.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1700,
+  "versionName": "0.17.0",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.17.0/matinee-0.17.0.apk",
+  "sha256": "5af651a72c1d5ed91cba2449fc75c912f480b16b57cf16f3bb10385f09662974",
+  "releaseNotes": "**What's new**\n- Studios. Movies and Shows now have a Studios row, so you can browse by who made something, not just where it streams. Pick Netflix, HBO, A24, Pixar, the BBC, ABC and more to see everything they made, sorted best rated first.\n- The row shows your 10 busiest studios. All studios at the end lists every one with how many titles each has. There are 38 to start with, from Disney and Marvel to Hallmark, UFC and WWE.\n- Search finds studios too. Try \"pixar\" or \"hbo\".\n- Videos that are slow to start are given time to load instead of being cut off. One that isn't loading at all switches to the other player sooner.\n- Category pages now show a grid while they load, the same shape as what's coming.\n\n**Fixed**\n- Matinee could crash the first time you opened it after an update, while it was loading the new film and show info. It now waits its turn instead.\n- A person's page could fail to load during that same update. It doesn't any more.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
