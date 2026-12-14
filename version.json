@@ -1,8 +1,8 @@
 {
-  "versionCode": 1700,
-  "versionName": "0.17.0",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.17.0/matinee-0.17.0.apk",
-  "sha256": "5af651a72c1d5ed91cba2449fc75c912f480b16b57cf16f3bb10385f09662974",
-  "releaseNotes": "**What's new**\n- Studios. Movies and Shows now have a Studios row, so you can browse by who made something, not just where it streams. Pick Netflix, HBO, A24, Pixar, the BBC, ABC and more to see everything they made, sorted best rated first.\n- The row shows your 10 busiest studios. All studios at the end lists every one with how many titles each has. There are 38 to start with, from Disney and Marvel to Hallmark, UFC and WWE.\n- Search finds studios too. Try \"pixar\" or \"hbo\".\n- Videos that are slow to start are given time to load instead of being cut off. One that isn't loading at all switches to the other player sooner.\n- Category pages now show a grid while they load, the same shape as what's coming.\n\n**Fixed**\n- Matinee could crash the first time you opened it after an update, while it was loading the new film and show info. It now waits its turn instead.\n- A person's page could fail to load during that same update. It doesn't any more.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1701,
+  "versionName": "0.17.1",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.17.1/matinee-0.17.1.apk",
+  "sha256": "874bc767565743cf6c54ec82abeab35b360658e48a5d3e033b0b4ca19ce32e46",
+  "releaseNotes": "**What's new**\n- Search is quicker. Picking Movies, Shows, People or Categories now only searches that, and All searches everything at once instead of one after another.\n- UFC and WWE are off the Studios row and All studios. Search for them by name to find them.\n\n**Fixed**\n- Home, Movies and Shows now fill the screen to the bottom while they load.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
