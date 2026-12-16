@@ -1,8 +1,8 @@
 {
-  "versionCode": 1800,
-  "versionName": "0.18.0",
-  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.18.0/matinee-0.18.0.apk",
-  "sha256": "f7663c8d6327de732fcc2c1a5a1c91144953b4eaa94a04e43d12ee646d4a3a3f",
-  "releaseNotes": "**What's new**\n- Choose your own Studios row. In Settings, Movie studios and Show studios let each profile pick up to 10 studios and put them in order. Back to automatic brings back the top 10.\n- Movie and show pages show their genres and studios as chips under the title. Press one to see everything else in it.\n- Genre pages, All and Recently Added have a Studio filter, so you can see just Netflix's action films.\n- ESPN, Box to Box, NFL Films and DAZN are new studios. Like UFC and WWE, they stay off the Studios row until you pick them.\n- Search suggests picking Movies, Shows, People or Categories for quicker results.\n\n**Fixed**\n- Going back to a movie or show page no longer blanks it for a moment.\n- Long menus now scroll instead of running off the screen.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
+  "versionCode": 1801,
+  "versionName": "0.18.1",
+  "apkUrl": "https://github.com/tomma-m/matinee-releases/releases/download/v0.18.1/matinee-0.18.1.apk",
+  "sha256": "a9c8a27d771e2094f867ca71657ea913a1d538068cafca48bbf2e29e47e80321",
+  "releaseNotes": "**What's new**\n- Netflix, Prime Video, Apple TV+ and Disney+ films now show under their studio. Before, only about 30 films counted as Netflix; now it's over 1,600. A film counts when it premiered on the streamer, so The Irishman and Glass Onion are under Netflix, but Oppenheimer isn't.\n\nFound a bug? Tell Tom what you pressed and what you expected.",
   "minVersionCode": null
 }
